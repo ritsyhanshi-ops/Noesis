@@ -1,8 +1,0 @@
-{
-  "appId": "com.noesis.studyapp",
-  "appName": "Noesis",
-  "webDir": "dist",
-  "server": {
-    "androidScheme": "https"
-  }
-}
